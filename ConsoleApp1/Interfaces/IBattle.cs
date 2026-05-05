@@ -1,10 +1,8 @@
-﻿
-
-using ConsoleApp1.Enum;
+﻿using ConsoleApp1.Enum;
 
 namespace ConsoleApp1.Interfaces;
 
 internal interface IBattle 
 {
-    public void GetMaps();
+    public void ChooseMapAndStart();
 }

@@ -4,7 +4,7 @@ using ConsoleApp1.Services;
 
 var gameService = new GameService();
 var dropService = new DropService(gameService);
-IBattle battleService = new Battle();
+IBattle battleService = new Battle(gameService);
 
 var starterCharacter = gameService.Characters[new Random().Next(gameService.Characters.Count)];
 
@@ -65,8 +65,7 @@ while (isRunning)
     switch (input)
     {
         case "1":
-            battleService.GetMaps();
-            string input1 = Console.ReadLine();
+            battleService.ChooseMapAndStart();
             break;
 
     }
