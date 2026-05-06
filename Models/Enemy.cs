@@ -15,6 +15,7 @@ internal class Enemy
     public Element Element { get; set; }
     public Map Map { get; set; }
     public int DropCount { get; set; }
+    public bool HasKilled = false;
 
     public void TakeDamage(int damage)
     {

@@ -2,13 +2,23 @@
 using ConsoleApp1.Models;
 using ConsoleApp1.Services;
 
+//var gameService = new GameService();
+//var dropService = new DropService(gameService);
+//IBattle battleService = new Battle(gameService);
+
+
 var gameService = new GameService();
 var dropService = new DropService(gameService);
-IBattle battleService = new Battle(gameService);
+Player player = new Player();
+
+IBattle battleService = new Battle(gameService, dropService, player);
+
+
+
 
 var starterCharacter = gameService.Characters[new Random().Next(gameService.Characters.Count)];
 
-Player player = new Player();
+//Player player = new Player();
 player.Characters.Add(starterCharacter);
 bool isRunning = true;
 

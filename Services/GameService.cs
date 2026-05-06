@@ -394,7 +394,7 @@ internal class GameService
             Strength = 15,
             Description = "Sludge monster oozes forward, reeking decay swallowing anything in its path",
             Element = Element.Water,
-            Map = Map.Ash_wastelands,
+            Map = Map.swamps,
             Health = 60,
             DropCount = 1
         },
@@ -406,18 +406,7 @@ internal class GameService
             Strength = 25,
             Description = "Jagged, ten-foot armor; cold, compound eyes watching as you're eaten alive.",
             Element = Element.Water,
-            Map = Map.Ash_wastelands,
-            Health = 90,
-            DropCount = 2
-        },
-        new Enemy
-        {
-            Name = "Giant Praying Mantis.",
-            Level = 2,
-            Strength = 25,
-            Description = "Jagged, ten-foot armor; cold, compound eyes watching as you're eaten alive.",
-            Element = Element.Water,
-            Map = Map.Ash_wastelands,
+            Map = Map.swamps,
             Health = 90,
             DropCount = 2
         },
